@@ -504,7 +504,7 @@
 
   function cardFileName() {
     var tag = lastResult ? lastResult.rate.rateText.replace('%', '') : '16.5';
-    return '연금플랜-세액공제-' + tag + '%.png';
+    return '연금플랜-세액공제-' + tag + '.png';
   }
 
   function canShareFiles() {
