@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>연금플랜 390px 레이아웃 검증</title>
+<style>
+  body { margin: 0; background: #d9ded9; font: 13px/1.5 system-ui, sans-serif; }
+  .bar { padding: 8px 12px; background: #1b2620; color: #fff; }
+  #f { width: 390px; height: 844px; border: 0; display: block; margin: 12px auto; background: #fff; }
+  #out { margin: 12px; padding: 10px; background: #fff; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div class="bar">연금플랜 · iframe 390px (iPhone 폭) 레이아웃·가로 넘침 검증</div>
+<iframe id="f" src="./"></iframe>
+<pre id="out">측정 중…</pre>
+<script>
+(function () {
+  function run() {
+    var f = document.getElementById('f');
+    var out = document.getElementById('out');
+    try {
+      var d = f.contentDocument;
+      var w = d.documentElement;
+      var over = [];
+      var nodes = d.querySelectorAll('body *');
+      for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        if (el.tagName === 'SCRIPT' || el.tagName === 'STYLE') continue;
+        var r = el.getBoundingClientRect();
+        if (r.width === 0 && r.height === 0) continue;
+        if (r.right > 390.5 || r.left < -0.5) {
+          over.push(el.tagName.toLowerCase() + (el.className ? '.' + String(el.className).split(' ')[0] : '') +
+            ' left=' + Math.round(r.left) + ' right=' + Math.round(r.right));
+        }
+      }
+      var txt = 'scrollWidth=' + w.scrollWidth + ' clientWidth=' + w.clientWidth +
+        ' bodyScroll=' + d.body.scrollWidth + ' overflowElements=' + over.length;
+      out.textContent = txt + (over.length ? '\n' + over.slice(0, 15).join('\n') : '\n가로 넘침 없음');
+      document.title = '390px ' + txt;
+    } catch (e) {
+      out.textContent = '측정 실패: ' + e.message;
+    }
+  }
+  document.getElementById('f').addEventListener('load', function () {
+    setTimeout(run, 1200);
+  });
+})();
+</script>
+</body>
+</html>
