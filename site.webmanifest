@@ -1,0 +1,14 @@
+{
+  "name": "연금플랜 — 연금저축·IRP·ISA 세액공제 계산기",
+  "short_name": "연금플랜",
+  "description": "2026년 귀속 연금저축·IRP·ISA 세액공제 한도와 12/31까지 추가 납입액, 환급액을 계산합니다.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f5",
+  "theme_color": "#2f6b4f",
+  "lang": "ko-KR",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

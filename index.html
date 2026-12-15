@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>연금저축·IRP·ISA 세액공제 계산기 2026 — 12월 31일까지 얼마 넣으면 얼마 돌려받나 | 연금플랜</title>
+<meta name="description" content="2026년 귀속 연금계좌 세액공제를 계산합니다. 연금저축 600만원·IRP 합산 900만원, ISA 만기 전환 시 최대 1,200만원까지. 총급여 5,500만원(종합소득 4,500만원) 기준 16.5%/13.2%, 최대 환급 198만원. 기존 납입액을 넣으면 12월 31일까지 추가 납입할 금액과 더 돌려받을 금액을 바로 알려줍니다. 회원가입 없이 브라우저에서만 계산합니다.">
+<meta name="keywords" content="연금저축 세액공제, IRP 세액공제, 연말정산 연금저축, 연금계좌 세액공제 한도, 연금저축 600만원, IRP 900만원, ISA 만기 전환, ISA 연금 전환 300만원, 연금저축 환급금 계산, 12월 31일 연금저축, 세액공제 16.5%, 13.2%, 종합소득세 연금저축, 연금플랜">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="tldR3Ye_xc5_NdtmMdgGuYQ8KIDD53MluiDKv1t4-3Y">
+<meta name="naver-site-verification" content="cfa4a30b9a286ac59415d08c323de349792c9cec">
+<meta name="author" content="PensionPlan">
+<meta name="theme-color" content="#2f6b4f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1411" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://jkjh4214-art.github.io/pension-plan/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css?v=20261215a">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="연금플랜 PensionPlan">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="연금저축·IRP, 12월 31일까지 얼마 더 넣으면 얼마 돌려받을까? — 연금플랜">
+<meta property="og:description" content="2026년 귀속 세액공제 한도(연금저축 600만·합산 900만·ISA 전환 1,200만)로 지금까지 납입액과 남은 한도를 계산하고, 12/31까지 추가 납입할 금액과 늘어나는 환급액을 알려줍니다.">
+<meta property="og:url" content="https://jkjh4214-art.github.io/pension-plan/">
+<meta property="og:image" content="https://jkjh4214-art.github.io/pension-plan/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="연금플랜 — 연금저축·IRP·ISA 세액공제 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="연금저축·IRP 세액공제 계산기 — 연금플랜">
+<meta name="twitter:description" content="연금저축 600만·IRP 합산 900만·ISA 전환 1,200만. 12/31까지 추가 납입액과 환급액을 계산합니다.">
+<meta name="twitter:image" content="https://jkjh4214-art.github.io/pension-plan/og-cover.png">
+
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3ELPQWRYY4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3ELPQWRYY4');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "연금플랜 — 연금저축·IRP·ISA 세액공제 계산기",
+  "alternateName": "PensionPlan Korea pension account tax credit calculator",
+  "url": "https://jkjh4214-art.github.io/pension-plan/",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "Tax calculator",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "description": "2026년 귀속 소득세법 제59조의3 기준으로 연금저축·IRP·ISA 만기 전환 세액공제를 계산하고, 12월 31일까지 추가로 납입할 금액과 늘어나는 환급액을 알려주는 무료 웹 도구.",
+  "featureList": [
+    "총급여 5,500만원·종합소득금액 4,500만원 기준 16.5%/13.2% 공제율 판정",
+    "연금저축 600만원·연금저축+IRP 합산 900만원 한도 계산",
+    "ISA 만기 후 60일 내 전환 추가한도(전환액 10%, 최대 300만원)",
+    "직전 과세기간 적용액을 뺀 ISA 추가한도 계산",
+    "결정세액 상한(공제 여력) 반영과 미공제 금액 안내",
+    "기존 납입액 기준 12/31 추가 납입 추천 배너",
+    "연금계좌 1,800만원 납입한도와 전환금액 별도 처리 안내",
+    "연말정산·종합소득세 구분 계산",
+    "결과 요약 복사·이미지 카드 저장·조건 링크"
+  ],
+  "publisher": { "@type": "Organization", "name": "PensionPlan" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "연금저축 세액공제 한도는 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "연금저축계좌는 연 600만원, 연금저축과 IRP·DC형 퇴직연금계좌를 합하면 연 900만원까지 세액공제 대상입니다. 연금저축에 900만원을 넣어도 공제 대상은 600만원이고, IRP에 300만원을 더 넣어야 900만원이 됩니다. IRP 단독으로 900만원을 채워도 됩니다. 공제율은 총급여 5,500만원 이하(종합소득금액 4,500만원 이하) 15%, 초과 12%에 지방소득세 10%를 더해 16.5%·13.2%가 됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "ISA 만기자금을 연금계좌로 옮기면 얼마나 더 공제되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "ISA 계약기간이 만료된 날부터 60일 이내에 잔액의 전부 또는 일부를 연금계좌로 납입하면 그 전환금액의 10%와 300만원 중 적은 금액이 기본 한도(900만원)에 더해집니다. 3,000만원을 전환하면 300만원이 추가되어 최대 1,200만원까지 공제 대상이 되고, 16.5% 구간이면 최대 198만원, 13.2% 구간이면 158만 4,000원을 돌려받습니다. 같은 ISA를 두 과세기간에 나눠 넣으면 300만원에서 직전 연도에 적용한 금액을 뺍니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "ISA 전환금액은 연 1,800만원 납입한도에 포함되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "포함되지 않습니다. 소득세법 시행령 제40조의2 제2항 제1호는 연금계좌 납입한도를 연 1,800만원과 ISA 전환금액을 합한 금액 이내로 정하고 있어, 전환금액은 1,800만원과 별도로 납입할 수 있습니다. 다만 금융회사에 ISA 만기전환금액으로 등록해야 하며, 일반 납입으로 처리되면 1,800만원 한도에 걸립니다. 계약기간 만료일 기준 잔액이 한도이고, 직전 과세기간과 걸쳐 납입하면 그만큼 차감됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "12월 31일에 넣으면 늦나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "12월 31일까지 실제로 입금되면 2026년 귀속분으로 인정됩니다. 다만 금융회사 마감시간과 계좌 이체 처리 시간이 있어 12월 30일까지 끝내는 편이 안전합니다. ISA 만기 전환은 만기일부터 60일이라는 별도 기한이 있어, 12월 말 만기라면 입금이 다음 해 1~2월이 될 수 있고 그때는 2027년 귀속분에 반영됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "환급액이 계산기와 다른 이유는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "세액공제는 낼 세금이 있어야 줄어듭니다. 소득세법 제61조 제3항에 따라 공제 합계가 산출세액을 넘으면 넘는 부분은 없는 것으로 보므로, 결정세액이 적으면 계산액만큼 돌려받지 못합니다. 실제 환급액은 이미 낸 기납부세액과 다른 세액공제·감면에 따라 달라집니다. 공제받지 못한 금액은 금융회사에 신청해 다음 과세기간 납입액으로 전환할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "IRP에 회사가 넣어준 돈도 세액공제 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. IRP·DC형에서 회사가 부담하는 사용자부담금과 이연된 퇴직소득은 세액공제 대상이 아닙니다. 가입자가 본인 돈으로 추가 납입한 금액만 공제 대상에 들어갑니다. 연말정산 때는 금융회사가 발급한 연금납입확인서의 공제 대상 금액을 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "연금저축에 넣은 돈을 중간에 빼면 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "세액공제를 받은 금액과 운용수익은 연금수령 요건(만 55세 이후, 가입 후 5년 경과, 연금수령한도 이내)을 채워 받으면 3.3~5.5%의 연금소득세가 붙고, 그 전에 해지하거나 연금 외로 인출하면 기타소득세 16.5%가 부과됩니다. 공제받은 금액보다 세금이 커질 수 있으니 노후자금 성격으로 유지하는 것이 전제입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "근로소득 외 소득이 있으면 공제율이 달라지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "달라질 수 있습니다. 근로소득만 있으면 총급여 5,500만원이 기준이지만, 사업소득·이자·배당 등이 종합소득과세표준에 합산되면 종합소득금액 4,500만원이 기준이 됩니다. 총급여는 5,500만원 이하인데 종합소득금액이 4,500만원을 넘으면 12% 구간으로 내려갑니다. 이 계산기에서 '근로소득 외 합산 소득이 있다'를 켜면 종합소득금액 기준으로 판정합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "세액공제 한도를 넘게 넣으면 손해인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "손해는 아니지만 그해에 공제는 받지 못합니다. 연금계좌 납입한도는 연 1,800만원(ISA 전환금액 별도)이라 900만원을 넘겨 넣을 수 있고, 공제받지 않은 원금은 나중에 인출할 때 과세제외 금액으로 구분됩니다. 다만 그 원금에서 생긴 운용수익은 과세 대상이고, 자금이 묶이므로 한도까지만 넣는 편이 보통 유리합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 소득·납입액이 저장되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "저장되지 않습니다. 모든 계산은 브라우저 안에서만 이루어지고 서버로 전송되지 않습니다. 이름·주민등록번호·계좌번호는 받지 않으며, 조건 링크에는 숫자만 담깁니다. 익명 방문 통계(GA4)만 집계합니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="brand"><span class="dot" aria-hidden="true">연</span> 연금플랜 <span class="brand-en">PensionPlan</span></div>
+    <h1>연금저축·IRP,<br class="nobr"> 12월 31일까지 얼마 더 넣으면<br class="nobr"> 얼마 돌려받을까?</h1>
+    <p class="lead">2026년 귀속 세액공제는 <strong>연금저축 600만원</strong>, <strong>IRP 합산 900만원</strong>, ISA 만기 전환까지 쓰면 <strong>1,200만원</strong>이 한도입니다. 지금까지 넣은 금액을 입력하면 <strong>남은 한도</strong>와 <strong>12/31까지 넣을 금액</strong>, <strong>늘어나는 환급액</strong>을 바로 계산합니다.</p>
+    <ul class="hero-facts">
+      <li><b>1,200만</b><span>ISA 전환 포함 최대 공제 대상</span></li>
+      <li><b>198만원</b><span>16.5% 구간 최대 환급</span></li>
+      <li><b id="days-left">12/31</b><span>2026년 귀속 납입 마감</span></li>
+    </ul>
+  </header>
+
+  <main>
+
+    <!-- 1. 입력 -->
+    <section class="panel" id="sec-input">
+      <div class="panel-head">
+        <span class="step">1</span>
+        <h2>내 소득과 지금까지 넣은 금액</h2>
+        <span class="asof">2026년 귀속</span>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="mode">신고 방식</label>
+        <select id="mode">
+          <option value="salary" selected>연말정산 (직장인·근로소득)</option>
+          <option value="composite">종합소득세 (사업소득·프리랜서·기타)</option>
+        </select>
+        <p class="hint">근로소득만 있으면 <b>총급여 5,500만원</b>, 그 외 소득이 섞이면 <b>종합소득금액 4,500만원</b>을 기준으로 16.5%와 13.2%가 갈립니다.</p>
+      </div>
+
+      <div class="field" id="salary-field">
+        <label class="field-label" for="salary">총급여 (연간, 만원)</label>
+        <div class="amount-row">
+          <div class="amount-input">
+            <input id="salary" type="text" inputmode="numeric" autocomplete="off" value="5000" aria-describedby="salary-unit">
+            <span id="salary-unit">만원</span>
+          </div>
+          <div class="quick" role="group" aria-label="총급여 빠른 선택">
+            <button type="button" data-set="salary" data-val="3600">3,600</button>
+            <button type="button" data-set="salary" data-val="4500">4,500</button>
+            <button type="button" data-set="salary" data-val="5500">5,500</button>
+            <button type="button" data-set="salary" data-val="6500">6,500</button>
+            <button type="button" data-set="salary" data-val="8000">8,000</button>
+          </div>
+        </div>
+        <p class="hint">비과세 식대·자가운전보조금을 뺀 원천징수영수증의 <b>총급여액</b>입니다. 연봉이 5,500만원을 넘어도 총급여가 5,500만원 이하이면 16.5% 구간입니다.</p>
+      </div>
+
+      <div class="field hidden" id="composite-field">
+        <label class="field-label" for="composite">종합소득금액 (연간, 만원)</label>
+        <div class="amount-row">
+          <div class="amount-input">
+            <input id="composite" type="text" inputmode="numeric" autocomplete="off" value="3000" aria-describedby="composite-unit">
+            <span id="composite-unit">만원</span>
+          </div>
+          <div class="quick" role="group" aria-label="종합소득금액 빠른 선택">
+            <button type="button" data-set="composite" data-val="2400">2,400</button>
+            <button type="button" data-set="composite" data-val="3600">3,600</button>
+            <button type="button" data-set="composite" data-val="4500">4,500</button>
+            <button type="button" data-set="composite" data-val="6000">6,000</button>
+          </div>
+        </div>
+        <p class="hint">매출이 아니라 <b>필요경비를 뺀 소득금액</b>입니다. 근로소득이 함께 있으면 근로소득금액까지 합산한 종합소득금액을 넣으세요.</p>
+      </div>
+
+      <div class="toggles">
+        <label class="toggle" id="use-composite-toggle">
+          <input id="use-composite" type="checkbox">
+          <span class="toggle-ui" aria-hidden="true"></span>
+          <span class="toggle-text">
+            <b>근로소득 외에 합산할 소득이 있다</b>
+            <small>사업·이자·배당·임대소득이 있으면 총급여가 아니라 종합소득금액 기준으로 판정합니다</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="sub-block hidden" id="composite-sub">
+        <div class="field">
+          <label class="field-label" for="composite2">종합소득금액 (합산 후, 만원)</label>
+          <input id="composite2" type="text" inputmode="numeric" autocomplete="off" value="4500">
+        </div>
+        <p class="hint">근로소득금액(총급여 − 근로소득공제)과 사업소득 등을 합한 금액입니다. 4,500만원을 넘으면 13.2% 구간입니다.</p>
+      </div>
+
+      <div class="split-head" style="margin-top:22px">
+        <h3>지금까지 납입한 금액</h3>
+        <span class="tag">2026년 1월 1일 ~ 오늘</span>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="pension">연금저축 납입액 (만원)</label>
+        <div class="amount-row">
+          <div class="amount-input">
+            <input id="pension" type="text" inputmode="numeric" autocomplete="off" value="0" aria-describedby="pension-unit">
+            <span id="pension-unit">만원</span>
+          </div>
+          <div class="quick" role="group" aria-label="연금저축 납입액 빠른 선택">
+            <button type="button" data-set="pension" data-val="0">0</button>
+            <button type="button" data-set="pension" data-val="100">100</button>
+            <button type="button" data-set="pension" data-val="300">300</button>
+            <button type="button" data-set="pension" data-val="600">600</button>
+          </div>
+        </div>
+        <p class="hint">연금저축펀드·연금보험·신탁 등 <b>연금저축계좌 전체</b>의 올해 납입액입니다. 세액공제 한도는 이 계좌만으로 <b>600만원</b>입니다.</p>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="irp">IRP·DC형 본인 추가납입액 (만원)</label>
+        <div class="amount-row">
+          <div class="amount-input">
+            <input id="irp" type="text" inputmode="numeric" autocomplete="off" value="0" aria-describedby="irp-unit">
+            <span id="irp-unit">만원</span>
+          </div>
+          <div class="quick" role="group" aria-label="IRP 납입액 빠른 선택">
+            <button type="button" data-set="irp" data-val="0">0</button>
+            <button type="button" data-set="irp" data-val="100">100</button>
+            <button type="button" data-set="irp" data-val="300">300</button>
+            <button type="button" data-set="irp" data-val="600">600</button>
+          </div>
+        </div>
+        <p class="hint">회사가 넣어준 사용자부담금과 이연된 퇴직소득은 <b>공제 대상이 아닙니다</b>. 본인 돈으로 추가 납입한 금액만 넣으세요. 연금저축과 합쳐 <b>900만원</b>이 한도입니다.</p>
+      </div>
+
+      <div class="split-head" style="margin-top:22px">
+        <h3>ISA 만기 전환 (해당되면)</h3>
+        <span class="tag">전환액의 10% · 최대 300만원</span>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="isa">올해 연금계좌로 옮긴 ISA 만기자금 (만원)</label>
+        <div class="amount-row">
+          <div class="amount-input">
+            <input id="isa" type="text" inputmode="numeric" autocomplete="off" value="0" aria-describedby="isa-unit">
+            <span id="isa-unit">만원</span>
+          </div>
+          <div class="quick" role="group" aria-label="ISA 전환액 빠른 선택">
+            <button type="button" data-set="isa" data-val="0">없음</button>
+            <button type="button" data-set="isa" data-val="1000">1,000</button>
+            <button type="button" data-set="isa" data-val="2000">2,000</button>
+            <button type="button" data-set="isa" data-val="3000">3,000</button>
+          </div>
+        </div>
+        <div class="field two" style="margin-top:12px">
+          <div>
+            <label class="field-label" for="isa-to">전환 받은 계좌</label>
+            <select id="isa-to">
+              <option value="irp" selected>IRP (기본 한도 900만원까지)</option>
+              <option value="pension">연금저축 (기본 한도 600만원까지)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="isa-available">만기 예정·보유 ISA 잔액 (만원, 참고)</label>
+            <input id="isa-available" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+        <div class="toggles">
+          <label class="toggle">
+            <input id="isa-60" type="checkbox" checked>
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-text">
+              <b>만기일(또는 3년 경과 해지일)부터 60일 안에 넣었다</b>
+              <small>60일을 넘기면 추가한도가 없고 일반 납입으로 처리됩니다</small>
+            </span>
+          </label>
+          <label class="toggle">
+            <input id="isa-3y" type="checkbox" checked>
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-text">
+              <b>ISA 의무가입 3년을 채웠다</b>
+              <small>3년이 지났다면 만기 전이라도 잔액을 넣으면 만기로 봅니다</small>
+            </span>
+          </label>
+        </div>
+        <details class="calc-basis">
+          <summary>같은 ISA를 지난해에도 나눠 넣었나요?</summary>
+          <p class="hint" style="margin-top:10px">추가한도 300만원은 <b>직전 과세기간과 합쳐 한 번만</b> 적용됩니다. 지난해 같은 ISA 전환액으로 추가한도를 받았다면 그 금액을 넣으세요.</p>
+          <div class="field" style="margin-top:12px">
+            <label class="field-label" for="isa-prior">2025년에 적용받은 ISA 추가한도 (만원)</label>
+            <input id="isa-prior" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </details>
+      </div>
+
+      <div class="split-head" style="margin-top:22px">
+        <h3>공제에 쓸 수 있는 세액 (선택)</h3>
+        <span class="tag">결정세액 상한</span>
+      </div>
+      <div class="field">
+        <label class="field-label" for="capacity">다른 공제를 빼고 남은 세액 (만원)</label>
+        <input id="capacity" type="text" inputmode="numeric" autocomplete="off" value="" placeholder="모르면 비워 두세요">
+        <p class="hint">세액공제는 낼 세금이 있어야 줄어듭니다. 산출세액에서 다른 세액공제·감면을 뺀 <b>결정세액</b>이 공제 한도가 됩니다(소득세법 제61조 제3항). 비워 두면 계산상 공제액을 그대로 보여줍니다.</p>
+      </div>
+    </section>
+
+    <!-- 2. 결과 -->
+    <section class="panel result" id="sec-result">
+      <div class="panel-head">
+        <span class="step">2</span>
+        <h2>남은 한도와 환급액</h2>
+        <span class="asof" id="result-asof">2026년 귀속 기준</span>
+      </div>
+
+      <div class="rec" id="rec-box">
+        <span class="rec-tag" id="rec-tag">12/31 추천</span>
+        <h3 id="rec-title">얼마를 더 넣으면 얼마 돌려받는지 계산합니다</h3>
+        <p id="rec-text">아래에 납입액을 입력하면 바로 계산합니다.</p>
+        <small id="rec-foot"></small>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi main">
+          <span class="kpi-label">세액공제 대상 납입액</span>
+          <span class="kpi-value" id="kpi-credited">0원</span>
+          <span class="kpi-foot" id="kpi-credited-foot">한도 1,200만원</span>
+        </div>
+        <div class="kpi gain">
+          <span class="kpi-label">예상 세액공제</span>
+          <span class="kpi-value" id="kpi-credit">0원</span>
+          <span class="kpi-foot" id="kpi-credit-foot">지방소득세 포함</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">적용 공제율</span>
+          <span class="kpi-value" id="kpi-rate">16.5%</span>
+          <span class="kpi-foot" id="kpi-rate-foot">총급여 기준</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">남은 기본 한도</span>
+          <span class="kpi-value" id="kpi-room">900만원</span>
+          <span class="kpi-foot" id="kpi-room-foot">900만원 중</span>
+        </div>
+      </div>
+
+      <div class="split-head">
+        <h3>계산 내역</h3>
+        <span class="tag" id="calc-tag">연말정산 · 16.5%</span>
+      </div>
+      <div class="table-scroll">
+        <table class="stmt">
+          <thead>
+            <tr><th>항목</th><th class="num">금액</th><th class="num">비고</th></tr>
+          </thead>
+          <tbody id="stmt-body"></tbody>
+        </table>
+      </div>
+      <p class="table-note" id="stmt-note">공제율은 소득세 15%·12%에 지방소득세 10%를 더한 값(16.5%·13.2%)입니다. 소득세와 지방소득세는 각각 원 미만을 버립니다.</p>
+
+      <div class="split-head" style="margin-top:24px">
+        <h3>한도 사용률</h3>
+        <span class="tag">2026년 귀속</span>
+      </div>
+      <div class="bars" id="bars"></div>
+
+      <div class="callout hidden" id="warn-box"></div>
+      <ul class="notes" id="notes"></ul>
+    </section>
+
+    <!-- 3. 공유 -->
+    <section class="panel" id="sec-share">
+      <div class="panel-head">
+        <span class="step">3</span>
+        <h2>저장·공유</h2>
+      </div>
+      <div class="share-btns">
+        <button type="button" class="btn primary" id="btn-copy">결과 요약 복사</button>
+        <button type="button" class="btn" id="btn-png">결과 이미지 저장</button>
+        <button type="button" class="btn" id="btn-share" hidden>공유하기</button>
+        <button type="button" class="btn" id="btn-link">조건 링크 복사</button>
+      </div>
+      <p class="hint" id="share-msg">이미지는 휴대폰 갤러리·PC 다운로드 폴더에 저장됩니다. 공유 링크에는 조건 숫자만 담기고 이름·주민등록번호는 담기지 않습니다.</p>
+      <div class="share-preview">
+        <canvas id="card-canvas" width="1080" height="1350" aria-label="결과 카드 미리보기"></canvas>
+      </div>
+      <textarea id="summary-out" class="summary-out" readonly aria-label="결과 요약문"></textarea>
+    </section>
+
+    <!-- 4. 12월에 할 일 -->
+    <section class="panel" id="sec-todo">
+      <div class="panel-head">
+        <h2>12월 31일 전에 할 일</h2>
+        <span class="asof" id="todo-asof">D-day</span>
+      </div>
+      <ul class="steps">
+        <li>
+          <span class="n">1</span>
+          <span><b>남은 한도만큼 추가 납입</b><span class="s">증권사·은행 앱에서 연금저축과 IRP에 12월 31일까지 입금합니다. 올해 입금분만 2026년 귀속으로 인정됩니다.</span></span>
+        </li>
+        <li>
+          <span class="n">2</span>
+          <span><b>ISA 만기자금은 ‘만기전환’으로 등록</b><span class="s">그냥 이체하면 일반 납입으로 처리되어 1,800만원 한도에 걸리고 추가한도도 사라집니다. 연금계좌를 받는 금융사에 ISA 만기전환금액으로 접수해 달라고 먼저 알리세요.</span></span>
+        </li>
+        <li>
+          <span class="n">3</span>
+          <span><b>연금납입확인서 확인</b><span class="s">연말정산 때 회사에 제출하거나 홈택스 연말정산간소화에서 조회합니다. IRP는 본인 추가납입분만 공제 대상으로 표시됩니다.</span></span>
+        </li>
+        <li>
+          <span class="n">4</span>
+          <span><b>결정세액이 적다면 전환 특례 검토</b><span class="s">공제 여력이 모자라 공제받지 못한 금액은 금융회사에 신청해 다음 과세기간 납입액으로 돌릴 수 있습니다(소득세법 시행령 제118조의3).</span></span>
+        </li>
+      </ul>
+      <div class="change-grid" style="margin-top:16px">
+        <div class="change">
+          <span class="ch-tag">연말정산</span>
+          <b>직장인</b>
+          <p>총급여 5,500만원 이하 16.5%, 초과 13.2%. 2026년 1월 급여에서 정산되며, 중도입사·퇴사자는 근무기간에 따라 회사별로 나눠 반영됩니다.</p>
+        </div>
+        <div class="change">
+          <span class="ch-tag">종합소득세</span>
+          <b>사업·프리랜서</b>
+          <p>종합소득금액 4,500만원 이하 16.5%. 2027년 5월 확정신고 때 세액공제로 반영되고, 기납부세액이 있으면 환급됩니다.</p>
+        </div>
+        <div class="change">
+          <span class="ch-tag">주의</span>
+          <b>묶이는 돈</b>
+          <p>세액공제는 노후자금으로 묶는 대가입니다. 중도해지하면 기타소득세 16.5%가 붙어 돌려받은 것보다 세금이 커질 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 기준 숫자 -->
+    <section class="panel" id="sec-rates">
+      <div class="panel-head">
+        <h2>2026년 귀속에 적용되는 숫자</h2>
+        <span class="asof">법령 원문 대조</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>항목</th><th class="num">2026년 귀속</th><th>근거</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>공제율 (소득세)</td><td class="num">15% / 12%</td><td>소득세법 제59조의3 ①</td></tr>
+            <tr><td>공제율 (지방소득세 포함)</td><td class="num">16.5% / 13.2%</td><td>소득세법 제103조의3</td></tr>
+            <tr><td>총급여 기준</td><td class="num">5,500만원</td><td>소득세법 제59조의3 ①</td></tr>
+            <tr><td>종합소득금액 기준</td><td class="num">4,500만원</td><td>소득세법 제59조의3 ①</td></tr>
+            <tr><td>연금저축 공제 한도</td><td class="num">600만원</td><td>소득세법 제59조의3 ① 단서</td></tr>
+            <tr><td>연금저축+IRP 합산 한도</td><td class="num">900만원</td><td>소득세법 제59조의3 ① 단서</td></tr>
+            <tr><td>ISA 전환 추가한도</td><td class="num">전환액 10% / 300만원</td><td>소득세법 제59조의3 ③④</td></tr>
+            <tr><td>ISA 전환 기한</td><td class="num">만기일부터 60일</td><td>시행령 제118조의2 ③</td></tr>
+            <tr><td>최대 공제 대상</td><td class="num">1,200만원</td><td>900만원 + 300만원</td></tr>
+            <tr><td>최대 환급액</td><td class="num">198만 / 158.4만원</td><td>16.5% / 13.2% 적용</td></tr>
+            <tr><td>연금계좌 납입한도</td><td class="num">1,800만원 + 전환금액</td><td>시행령 제40조의2 ②</td></tr>
+            <tr><td>연금 외 수령 과세</td><td class="num">기타소득세 16.5%</td><td>소득세법 제21조</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">2026년 12월 15일 국가법령정보센터 조문(소득세법 [시행 2026.7.1., 법률 제21221호], 시행령 [시행 2026.12.3., 대통령령 제36878호])과 국세청 「연금소득」 안내로 확인했습니다. 2026년 귀속분은 2026년 12월 31일까지 입금된 금액이 기준입니다.</p>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="panel faq" id="sec-faq">
+      <div class="panel-head">
+        <h2>자주 묻는 질문</h2>
+      </div>
+      <details>
+        <summary>연금저축 세액공제 한도는 얼마인가요?</summary>
+        <p>연금저축계좌는 <b>연 600만원</b>, 연금저축과 IRP·DC형 퇴직연금계좌를 합하면 <b>연 900만원</b>까지 세액공제 대상입니다. 연금저축에 900만원을 넣어도 공제 대상은 600만원이고, IRP에 300만원을 더 넣어야 900만원이 됩니다. IRP 단독으로 900만원을 채워도 됩니다. 공제율은 총급여 5,500만원 이하(종합소득금액 4,500만원 이하) 15%, 초과 12%에 지방소득세 10%를 더해 <b>16.5%·13.2%</b>가 됩니다.</p>
+      </details>
+      <details>
+        <summary>ISA 만기자금을 연금계좌로 옮기면 얼마나 더 공제되나요?</summary>
+        <p>ISA 계약기간이 만료된 날부터 <b>60일 이내</b>에 잔액의 전부 또는 일부를 연금계좌로 납입하면 그 전환금액의 <b>10%와 300만원 중 적은 금액</b>이 기본 한도(900만원)에 더해집니다. 3,000만원을 전환하면 300만원이 추가되어 최대 <b>1,200만원</b>까지 공제 대상이 되고, 16.5% 구간이면 최대 <b>198만원</b>, 13.2% 구간이면 <b>158만 4,000원</b>을 돌려받습니다. 같은 ISA를 두 과세기간에 나눠 넣으면 300만원에서 직전 연도에 적용한 금액을 뺍니다.</p>
+      </details>
+      <details>
+        <summary>ISA 전환금액은 연 1,800만원 납입한도에 포함되나요?</summary>
+        <p>포함되지 않습니다. 소득세법 시행령 제40조의2 제2항 제1호는 연금계좌 납입한도를 <b>연 1,800만원과 ISA 전환금액을 합한 금액</b> 이내로 정하고 있어, 전환금액은 1,800만원과 별도로 납입할 수 있습니다. 다만 금융회사에 <b>ISA 만기전환금액으로 등록</b>해야 하며, 일반 납입으로 처리되면 1,800만원 한도에 걸립니다. 계약기간 만료일 기준 잔액이 한도이고, 직전 과세기간과 걸쳐 납입하면 그만큼 차감됩니다.</p>
+      </details>
+      <details>
+        <summary>전환금액을 연금저축으로 받으면 손해인가요?</summary>
+        <p>공제 대상이 줄 수 있습니다. 연금저축은 600만원 한도가 먼저 적용되므로 전환금액을 연금저축으로 받으면 600만원까지만 공제 대상이 되고, 같은 금액을 IRP로 받으면 <b>기본 900만원 한도</b>까지 채울 수 있습니다. 전환만 한다면 연금저축 600만원 + ISA 추가 300만원 = 900만원, IRP로 받으면 900만원 + 300만원 = <b>1,200만원</b>까지 가능합니다. 다만 연금저축은 일부 인출이 상대적으로 자유롭다는 점은 장점입니다.</p>
+      </details>
+      <details>
+        <summary>12월 31일에 넣으면 늦나요?</summary>
+        <p><b>12월 31일까지 실제로 입금</b>되면 2026년 귀속분으로 인정됩니다. 다만 금융회사 마감시간과 이체 처리 시간이 있어 <b>12월 30일까지</b> 끝내는 편이 안전합니다. ISA 만기 전환은 만기일부터 60일이라는 별도 기한이 있어, 12월 말 만기라면 입금이 다음 해 1~2월이 될 수 있고 그때는 2027년 귀속분에 반영됩니다.</p>
+      </details>
+      <details>
+        <summary>환급액이 계산기와 다른 이유는 무엇인가요?</summary>
+        <p>세액공제는 낼 세금이 있어야 줄어듭니다. 소득세법 제61조 제3항에 따라 공제 합계가 산출세액을 넘으면 넘는 부분은 없는 것으로 보므로, <b>결정세액이 적으면 계산액만큼 돌려받지 못합니다</b>. 실제 환급액은 이미 낸 기납부세액과 다른 세액공제·감면에 따라 달라집니다. 위 입력란의 ‘공제에 쓸 수 있는 세액’에 결정세액을 넣으면 그 한도로 다시 계산합니다.</p>
+      </details>
+      <details>
+        <summary>IRP에 회사가 넣어준 돈도 세액공제 되나요?</summary>
+        <p>아닙니다. IRP·DC형에서 회사가 부담하는 <b>사용자부담금</b>과 이연된 퇴직소득은 세액공제 대상이 아닙니다. 가입자가 본인 돈으로 추가 납입한 금액만 공제 대상에 들어갑니다. 연말정산 때는 금융회사가 발급한 <b>연금납입확인서</b>의 공제 대상 금액을 확인하세요.</p>
+      </details>
+      <details>
+        <summary>연금저축에 넣은 돈을 중간에 빼면 어떻게 되나요?</summary>
+        <p>세액공제를 받은 금액과 운용수익은 연금수령 요건(만 55세 이후, 가입 후 5년 경과, 연금수령한도 이내)을 채워 받으면 <b>3.3~5.5%</b>의 연금소득세가 붙고, 그 전에 해지하거나 연금 외로 인출하면 <b>기타소득세 16.5%</b>가 부과됩니다. 900만원을 13.2%로 공제받고 수익 없이 해지하면 기타소득세 148만 5,000원으로 돌려받은 118만 8,000원보다 세금이 커집니다.</p>
+      </details>
+      <details>
+        <summary>근로소득 외 소득이 있으면 공제율이 달라지나요?</summary>
+        <p>달라질 수 있습니다. 근로소득만 있으면 <b>총급여 5,500만원</b>이 기준이지만, 사업소득·이자·배당 등이 종합소득과세표준에 합산되면 <b>종합소득금액 4,500만원</b>이 기준이 됩니다. 총급여는 5,500만원 이하인데 종합소득금액이 4,500만원을 넘으면 12% 구간으로 내려갑니다. 위 입력란에서 ‘근로소득 외에 합산할 소득이 있다’를 켜면 종합소득금액 기준으로 판정합니다.</p>
+      </details>
+      <details>
+        <summary>세액공제 한도를 넘게 넣으면 손해인가요?</summary>
+        <p>손해는 아니지만 그해에 공제는 받지 못합니다. 연금계좌 납입한도는 <b>연 1,800만원</b>(ISA 전환금액 별도)이라 900만원을 넘겨 넣을 수 있고, 공제받지 않은 원금은 나중에 인출할 때 과세제외 금액으로 구분됩니다. 다만 그 원금에서 생긴 운용수익은 과세 대상이고, 자금이 묶이므로 한도까지만 넣는 편이 보통 유리합니다.</p>
+      </details>
+      <details>
+        <summary>입력한 소득·납입액이 저장되나요?</summary>
+        <p>저장되지 않습니다. 모든 계산은 <b>브라우저 안에서만</b> 이루어지고 서버로 전송되지 않습니다. 이름·주민등록번호·계좌번호는 받지 않으며, 조건 링크에는 숫자만 담깁니다. 익명 방문 통계(GA4)만 집계합니다.</p>
+      </details>
+    </section>
+
+    <section class="panel privacy" id="sec-privacy">
+      <h2>개인정보</h2>
+      <p>입력값은 기기 안에서만 계산되며 서버로 전송되지 않습니다 · 익명 방문 통계(GA4)만 집계. 이름·주민등록번호·계좌번호는 받지 않으며, 공유 링크에는 조건 숫자만 담깁니다.</p>
+    </section>
+  </main>
+
+  <!-- 도구 링크 -->
+  <nav class="tool-links" aria-label="같은 곳에서 만든 도구">
+    <a class="tool-link" href="https://jkjh4214-art.github.io/yearend-card/">
+      <span class="tl-tag">연말정산</span>
+      <b>카드플랜</b>
+      <small>25% 문턱·12월 카드 배분</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/rent-plan/">
+      <span class="tl-tag">월세</span>
+      <b>월세플랜</b>
+      <small>월세 세액공제 vs 현금영수증</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/health-plan/">
+      <span class="tl-tag">건강보험</span>
+      <b>건보플랜</b>
+      <small>피부양자 탈락·지역가입자 보험료</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/leaveplan/">
+      <span class="tl-tag">육아휴직</span>
+      <b>리브플랜</b>
+      <small>육아휴직 급여·6+6 계산</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/kidsbenefit/">
+      <span class="tl-tag">아이 지원금</span>
+      <b>아이플랜</b>
+      <small>0~8세 지원금 타임라인</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/parking-compare/">
+      <span class="tl-tag">금리</span>
+      <b>금리플랜</b>
+      <small>파킹통장·예적금 세후 비교</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/checkupplan/">
+      <span class="tl-tag">건강검진</span>
+      <b>검진플랜</b>
+      <small>가족 건강검진 5년 캘린더</small>
+    </a>
+    <a class="tool-link" href="./" aria-current="page">
+      <span class="tl-tag">연금·절세</span>
+      <b>연금플랜</b>
+      <small>연금저축·IRP·ISA 세액공제</small>
+    </a>
+  </nav>
+
+  <footer>
+    <p><a href="https://jkjh4214-art.github.io/">도구 모음</a> · <a href="https://jkjh4214-art.github.io/yearend-card/">카드플랜</a> · <a href="https://jkjh4214-art.github.io/rent-plan/">월세플랜</a> · <a href="https://jkjh4214-art.github.io/health-plan/">건보플랜</a> · <a href="https://jkjh4214-art.github.io/leaveplan/">리브플랜</a> · <a href="https://jkjh4214-art.github.io/kidsbenefit/">아이플랜</a> · <a href="https://jkjh4214-art.github.io/parking-compare/">금리플랜</a> · <a href="https://jkjh4214-art.github.io/checkupplan/">검진플랜</a> · <a href="./">연금플랜</a> · <a href="https://jkjh4214-art.github.io/privacy-ledger/">내 폰만 가계부</a></p>
+    <p class="fine">연금플랜은 정보 제공용 계산기입니다. 2026년 귀속 소득세법 제59조의3·제61조 제3항·제103조의3, 소득세법 시행령 제118조의2·제40조의2·제118조의3, 조세특례제한법 제91조의18과 국세청 「연금소득」 안내(2026-12-15 확인)를 기준으로 하며 법적 효력이 없습니다. 실제 공제·환급액은 결정세액과 금융회사 처리에 따라 달라지니 국세청(126)이나 가입 금융회사에서 확인하세요. © 2026 PensionPlan</p>
+  </footer>
+</div>
+
+<script src="engine.js?v=20261215a"></script>
+<script src="app.js?v=20261215a"></script>
+</body>
+</html>
